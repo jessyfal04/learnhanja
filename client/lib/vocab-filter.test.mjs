@@ -30,6 +30,7 @@ test("classifies Migaku words and unknown words made only from learned Hanja", (
 	const knownWords = new Set(["인"]);
 	const ankiStatus = {characters: {人: {status: "known"}, 月: {status: "known"}, 金: {status: "known"}}};
 	assert.equal(vocabularyKnowledge(entries[1], knownWords, new Set(), ankiStatus), "known");
+	assert.equal(vocabularyKnowledge(entries[1], knownWords, new Set(["인"]), ankiStatus), "known");
 	assert.equal(vocabularyKnowledge(entries[0], knownWords, new Set(), ankiStatus), "target");
 	assert.equal(vocabularyKnowledge({hanja: "金月", hangul: "금월"}, knownWords, new Set(), ankiStatus), "target");
 	assert.equal(vocabularyKnowledge({hanja: "山", hangul: "산"}, knownWords, new Set(), ankiStatus), "unknown");

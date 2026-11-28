@@ -261,7 +261,7 @@ def main() -> int:
     parser.add_argument("--serve", action="store_true", help="Serve known words to LearnHanja")
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=8766, help="AnkiConnect port + 1")
-    parser.add_argument("--allow-origin", action="append", default=["https://local.jessyfal04.dev"], help="Additional browser origin")
+    parser.add_argument("--allow-origin", action="append", default=["https://local.jessyfal04.dev", "https://hanja.jessyfal04.dev"], help="Additional browser origin")
     parser.add_argument("--txt-output", type=Path, help="Write one known word per line")
     parser.add_argument("--language", default="ko")
     parser.add_argument("--status", default="KNOWN")

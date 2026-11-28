@@ -1,10 +1,10 @@
-import { initializeInsights, openInsights, renderInsights } from "./insights.js?v=25";
+import { initializeInsights, openInsights, renderInsights } from "./insights.js?v=26";
 import { initializeCheonjamun, renderCheonjamun } from "./cheonjamun.js?v=12";
 import { characterFieldChanged, clearSelection, loadCatalog, loadFields, loadIdiomFields, loadIdiomNoteTypes, loadMetadata, loadNoteTypes, refreshAuxiliaryStatus, refreshAuxiliaryStatuses, refreshConnection, refreshIdiomStatus, refreshStatus, selectStatus } from "./anki.js?v=15";
 import { autoSaveSelection, initializeFileSave, openBrowserFile, saveBrowserFile } from "./saves.js?v=8";
 import { hideMessage } from "./ui.js";
 import { initializeIdiomLevels, loadIdioms, renderIdioms } from "./idioms.js?v=22";
-import { buildVocabulary, renderSleepingVocabulary, renderVocabulary, scheduleVocabulary, showSleepingVocabulary } from "./vocab.js?v=13";
+import { buildVocabulary, renderSleepingVocabulary, renderVocabulary, scheduleVocabulary, showSleepingVocabulary } from "./vocab.js?v=14";
 import { showView } from "./views.js?v=4";
 import { initializeKnownWords } from "./known-words.js?v=1";
 import { queryFieldID, queryFromSearch, urlWithQuery } from "./url-query.js?v=1";

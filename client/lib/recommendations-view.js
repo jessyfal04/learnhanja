@@ -1,4 +1,4 @@
-import { insightLink } from "./insights.js?v=25";
+import { insightLink } from "./insights.js?v=26";
 import { buildChapterCandidates, defaultRecommendationWeights, normalizedRecommendationWeights, rankChapterCandidates } from "./recommendations.js?v=2";
 import { state } from "./state.js";
 import { loadVocabularyCatalog } from "./vocabulary-data.js?v=3";

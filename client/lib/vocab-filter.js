@@ -7,8 +7,8 @@ function rank(entry) {
 export function vocabularyKnowledge(entry, knownWords, markedWords, ankiStatus) {
 	if (!(knownWords instanceof Set)) return "unverified";
 	const hangul = String(entry.hangul || "").normalize("NFC");
-	if (markedWords instanceof Set && markedWords.has(hangul)) return "marked";
 	if (knownWords.has(hangul)) return "known";
+	if (markedWords instanceof Set && markedWords.has(hangul)) return "marked";
 	const characters = Array.from(new Set(Array.from(String(entry.hanja || "").normalize("NFKC")).filter((character) => /[\u3400-\u9fff\uf900-\ufaff]/u.test(character))));
 	const learned = characters.length > 0 && characters.every((character) => {
 		const info = ankiStatus?.characters?.[character];
