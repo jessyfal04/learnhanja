@@ -1,7 +1,7 @@
 import { state } from "./state.js";
 import { refreshStatus, renderCatalog } from "./anki.js?v=14";
 import { loadStaticJSON } from "./static-data.js";
-import { showView } from "./views.js?v=3";
+import { showView } from "./views.js?v=5";
 import { decomposeHanja, filterRelated, hangulCandidates, isHanja, levelFor, normalize, parseText, referenceFor, statusFor, studyInfo } from "./insight-data.js?v=6";
 import { urlWithQuery } from "./url-query.js?v=1";
 import { loadVocabularyCatalog, relatedVocabulary } from "./vocabulary-data.js?v=3";

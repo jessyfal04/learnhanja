@@ -308,6 +308,15 @@ body .hanja-button.is-danger.is-light {
 	white-space: nowrap;
 }
 
+.topik-vocabulary-sentence {
+	min-width: 16rem;
+	max-width: 32rem;
+}
+
+.topik-vocabulary-candidate:last-child {
+	margin-bottom: 0 !important;
+}
+
 .frequency-info-cell {
 	white-space: nowrap;
 }

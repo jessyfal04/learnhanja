@@ -1,8 +1,8 @@
 import { state } from "./state.js";
 import { koreanError, setLoading, showMessage } from "./ui.js";
 import { countSleepingVocabulary, filterAndSortVocabulary, vocabularyKnowledge } from "./vocab-filter.js?v=2";
-import { showView } from "./views.js?v=3";
-import { insightLink } from "./insights.js?v=26";
+import { showView } from "./views.js?v=5";
+import { insightLink } from "./insights.js?v=27";
 import { loadVocabularyCatalog, searchVocabulary } from "./vocabulary-data.js?v=3";
 import { fillStatusCharacters } from "./status-characters.js?v=1";
 import { closeFrequencyPopover, frequencyCell } from "./frequency-display.js?v=1";

@@ -5,8 +5,8 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>한자 배우기</title>
 	<link rel="stylesheet" href="/style/bulma.min.css">
-	<link rel="stylesheet" href="/style/style.css?v=33">
-	<script type="module" src="/lib/app.js?v=65"></script>
+	<link rel="stylesheet" href="/style/style.css?v=34">
+	<script type="module" src="/lib/app.js?v=66"></script>
 </head>
 <body>
 	<section class="hero is-primary is-small"><div class="hero-body"><div class="container app-header">
@@ -23,6 +23,7 @@
 			<li id="charactersTab"><a href="#characters"><svg class="menu-icon" aria-hidden="true"><use href="/style/menu-icons.svg#characters"></use></svg><span>한자 선택</span></a></li>
 			<li id="insightsTab"><a href="#insights"><svg class="menu-icon" aria-hidden="true"><use href="/style/menu-icons.svg#insights"></use></svg><span>한자 탐구</span></a></li>
 			<li id="vocabularyTab"><a href="#vocabulary"><svg class="menu-icon" aria-hidden="true"><use href="/style/menu-icons.svg#vocabulary"></use></svg><span>어휘</span></a></li>
+			<li id="topikVocabularyTab"><a href="#topikVocabulary"><svg class="menu-icon" aria-hidden="true"><use href="/style/menu-icons.svg#vocabulary"></use></svg><span>TOPIK 어휘</span></a></li>
 			<li id="idiomsTab"><a href="#idioms"><svg class="menu-icon" aria-hidden="true"><use href="/style/menu-icons.svg#idioms"></use></svg><span>사자성어</span></a></li>
 			<li id="cheonjamunTab"><a href="#cheonjamun"><svg class="menu-icon" aria-hidden="true"><use href="/style/menu-icons.svg#cheonjamun"></use></svg><span>천자문</span></a></li>
 			<li id="gamesTab"><a href="#games"><svg class="menu-icon" aria-hidden="true"><use href="/style/menu-icons.svg#games"></use></svg><span>게임</span></a></li>
@@ -145,6 +146,22 @@
 					<div class="column is-half-tablet is-one-quarter-desktop"><label class="label" for="maxRank">최대 빈도 순위</label><input id="maxRank" class="input" type="number" min="1" step="1" placeholder="제한 없음"></div>
 				</div>
 				<div class="table-container"><table class="table is-striped is-hoverable is-fullwidth"><thead><tr><th>상태</th><th>한자</th><th>한글</th><th>뜻</th><th>종합 빈도</th></tr></thead><tbody id="vocabBody"></tbody></table></div>
+			</section>
+		</div>
+
+		<div id="topikVocabularyView" class="is-hidden">
+			<section class="box" aria-labelledby="topikVocabularyTitle">
+				<h2 id="topikVocabularyTitle" class="title is-4 mb-1">TOPIK 어휘</h2>
+				<p class="subtitle is-6">단어 · 목록의 영어 뜻 · 예문 · 가능한 한자 표기</p>
+				<p class="help mb-3">한글 표기가 정확히 일치하는 한국어기초사전 항목을 찾습니다. 일치하지 않는 하다·되다 단어는 어근을 찾습니다. 동음이의어는 뜻으로 판별하지 않고 가능한 표기를 모두 보여 줍니다. 한자 학습 여부는 앙키 독음 덱 기준입니다.</p>
+				<div class="columns is-multiline">
+					<div class="column is-half-tablet"><label class="label" for="topikVocabularyFilter">검색</label><input id="topikVocabularyFilter" class="input" type="search" placeholder="단어, 뜻, 예문, 한자"></div>
+					<div class="column is-one-quarter-tablet"><label class="label" for="topikVocabularyWordFilter">Migaku 단어 상태</label><div class="select is-fullwidth"><select id="topikVocabularyWordFilter"><option value="all">모두</option><option value="known">아는 단어</option><option value="marked">표시한 단어</option><option value="unknown">모르는 단어</option></select></div></div>
+					<div class="column is-one-quarter-tablet"><label class="label" for="topikVocabularyHanjaFilter">한자 상태</label><div class="select is-fullwidth"><select id="topikVocabularyHanjaFilter"><option value="all">모두</option><option value="known">모든 한자를 배운 표기 있음</option><option value="unknown">그 외</option></select></div></div>
+				</div>
+				<p id="topikVocabularySummary" class="help mb-3" role="status">목록을 불러오는 중…</p>
+				<div class="table-container"><table class="table is-striped is-hoverable is-fullwidth"><thead><tr><th>단어</th><th>목록의 뜻</th><th>예문</th><th>가능한 한자 표기</th></tr></thead><tbody id="topikVocabularyBody"></tbody></table></div>
+				<div class="has-text-centered mt-4"><button id="topikVocabularyMore" class="button is-light is-hidden" type="button">더 보기</button></div>
 			</section>
 		</div>
 

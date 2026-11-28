@@ -5,6 +5,7 @@ LearnHanja is a self-hosted web app for studying Korean Hanja.
 - Select characters from the 3,500-character 어문회 catalog
 - Overlay your local Anki study state
 - Discover KRDict vocabulary made from the selected characters
+- Browse 1,666 TOPIK words with example sentences, English meanings, possible KRDict Hanja spellings, and live Anki/Migaku status
 - Read the 천자문 as an Anki-aware, ordered learning path
 - Browse and filter 447 unique 사자성어
 - Explore readings, meanings, radicals, stroke counts, related words, and idioms
@@ -184,6 +185,8 @@ Four independent rankings contribute to the aggregate frequency:
 - **KDrama rank** — position in the Korean drama frequency list from [Alexander-Nilsson/dictionaries](https://github.com/Alexander-Nilsson/dictionaries/blob/main/ko/frequency_lists/KDrama.json)
 
 The table shows the arithmetic mean of available exact-match ranks followed by an ⓘ detail button. Hover or focus the button to see the mean, median, and all four source ranks. The default frequency sort and rank filter use the mean.
+
+The **TOPIK 어휘** tab shows the supplied `topik-all-1666.tsv` word, English definition, and sentence. It lists every exact-Hangul KRDict Hanja spelling and its own English meaning. For words ending in `하다` or `되다` without an exact catalog match, it also tries the noun base. It does not choose a sense among homophones. Each candidate shows whether all its Hanja are actively learned in the Anki 독음 deck; known and marked word status comes separately from Migaku. Search and filters use the live browser state. The TSV is bundled at `client/data/topik-all-1666.tsv`.
 
 ### 4. Follow the 천자문 learning path
 
