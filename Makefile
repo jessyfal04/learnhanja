@@ -6,9 +6,8 @@ IMAGE ?= jessyfal04/hanja
 TAG ?= tagname
 export COMMIT_MESSAGE
 
-run:
-	@set -a; if [ -f .env.local ]; then . ./.env.local; fi; set +a; \
-	GOCACHE=$(GOCACHE) go run ./server/main -port $(PORT)
+run: build
+	@bash scripts/run_local.sh "$(PORT)"
 
 build:
 	mkdir -p bin

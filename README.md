@@ -71,6 +71,7 @@ The builder requires `*_TOPIK_II_Reading_Listening_Migaku.epub` files with all 5
 ### Requirements
 
 - Go 1.24 or newer
+- Bash and Python 3 for `make run` and the Migaku local bridge
 - Node.js, only for the JavaScript tests
 - Anki plus [AnkiConnect](https://ankiweb.net/shared/info/2055492159), only for the optional study-state overlay
 
@@ -82,11 +83,11 @@ make run
 
 Then open <http://127.0.0.1:8004>.
 
-- `make run` loads `OPENAI_API_KEY` from `.env.local` when that file exists
+- `make run` builds the app, loads `OPENAI_API_KEY` from `.env.local` when present, and starts the Migaku local bridge on port `8766`; stopping the command stops both processes
 - `make docker-run` passes the ignored `.env.local` into the container when present
 - The default listen address is `::`, so the app is reachable through any network interface
 - To restrict it to the same machine, run `go run ./server/main -host 127.0.0.1`
-- To change the port, run `go run ./server/main -port 8090`
+- To change the app port while keeping the Migaku bridge, run `make run PORT=8090`
 
 ### Run with Docker
 
@@ -151,7 +152,7 @@ The command prints `migakuCounts` to stderr with word-level known, learning, tra
 python3 scripts/extract_migaku_known_korean.py --stats > .migaku
 ```
 
-- Or start its local bridge, then press **포트에서 불러오기**:
+- `make run` starts the local bridge automatically. To run the bridge separately, then press **포트에서 불러오기**:
 
 ```bash
 python3 scripts/extract_migaku_known_korean.py --serve --port 8766
