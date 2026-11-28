@@ -11,7 +11,7 @@ export function loadVocabularyCatalog() {
 }
 
 export function expandCatalog(rows) {
-	return rows.map(([hanja, hangul, meanings, definitions, pokemonRank, niklRank, hermitDaveRank]) => ({
+	return rows.map(([hanja, hangul, meanings, definitions, pokemonRank, niklRank, hermitDaveRank, kdramaRank]) => ({
 		hanja,
 		hangul,
 		meanings,
@@ -19,6 +19,7 @@ export function expandCatalog(rows) {
 		pokemonRank,
 		niklRank,
 		hermitDaveRank,
+		kdramaRank,
 	}));
 }
 

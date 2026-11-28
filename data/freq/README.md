@@ -1,6 +1,6 @@
 # Vocabulary frequency sources
 
-The vocabulary table uses three independent ranked Hangul lists. They rank KRDict entries; they do not supply the vocabulary spelling or meaning.
+The vocabulary table uses four independent ranked Hangul lists. They rank KRDict entries; they do not supply the vocabulary spelling or meaning.
 
 ## NIKL.json
 
@@ -25,6 +25,10 @@ Source: [HermitDave/FrequencyWords Korean 2018 50K](https://github.com/hermitdav
 
 The source contains 50,000 `word count` lines in descending frequency order. The application uses the one-based source position as the exact Hangul spelling's rank.
 
+## KDrama.json
+
+Source: [Alexander-Nilsson/dictionaries Korean KDrama frequency list](https://github.com/Alexander-Nilsson/dictionaries/blob/b0000304fc4b869642e8f147c9b7664b2b59dabd/ko/frequency_lists/KDrama.json). This is a snapshot of its ordered JSON list at commit `b0000304fc4b869642e8f147c9b7664b2b59dabd`. The file contains 20,000 nonempty words and a trailing empty entry; each matched word keeps its one-based source position. The upstream repository does not state a license.
+
 ## Application rule
 
-The app performs an exact lookup of each KRDict Hangul spelling in all three lists. A missing rank is stored as `0`. The displayed aggregate is the arithmetic mean of the available positive ranks; its detail popover shows that mean, the median, and each source rank. Default frequency ordering and the maximum-rank filter use the mean.
+The app performs an exact lookup of each KRDict Hangul spelling in all four lists. A missing rank is stored as `0`. The displayed aggregate is the arithmetic mean of the available positive ranks; its detail popover shows that mean, the median, and each source rank. Default frequency ordering and the maximum-rank filter use the mean.

@@ -176,13 +176,14 @@ Every selection change schedules a vocabulary refresh in the background, so the 
 - Limit results by maximum frequency rank
 - Open a word directly in **한자 탐구**
 
-Three independent rankings contribute to the aggregate frequency:
+Four independent rankings contribute to the aggregate frequency:
 
 - **NIKL rank** — position in the National Institute of Korean Language's *현대 국어 사용 빈도 조사*
 - **Pokémon rank** — frequency in normalized Korean game text from *Pokémon Sword* and *Pokémon Legends: Arceus*
 - **HermitDave rank** — position in the 2018 Korean 50K list from *FrequencyWords*
+- **KDrama rank** — position in the Korean drama frequency list from [Alexander-Nilsson/dictionaries](https://github.com/Alexander-Nilsson/dictionaries/blob/main/ko/frequency_lists/KDrama.json)
 
-The table shows the arithmetic mean of available exact-match ranks followed by an ⓘ detail button. Hover or focus the button to see the mean, median, and all three source ranks. The default frequency sort and rank filter use the mean.
+The table shows the arithmetic mean of available exact-match ranks followed by an ⓘ detail button. Hover or focus the button to see the mean, median, and all four source ranks. The default frequency sort and rank filter use the mean.
 
 ### 4. Follow the 천자문 learning path
 

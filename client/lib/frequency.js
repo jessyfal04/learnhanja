@@ -1,5 +1,5 @@
 export function frequencyRanks(entry) {
-	return [entry.pokemonRank, entry.niklRank, entry.hermitDaveRank].map(Number).filter((rank) => rank > 0);
+	return [entry.pokemonRank, entry.niklRank, entry.hermitDaveRank, entry.kdramaRank].map(Number).filter((rank) => rank > 0);
 }
 
 export function frequencyMean(entry) {

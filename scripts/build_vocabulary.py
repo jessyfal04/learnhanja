@@ -49,6 +49,7 @@ def main():
     pokemon = load_ranks(ROOT / "data/freq/Pokémon.json")
     nikl = load_ranks(ROOT / "data/freq/NIKL.json")
     hermit_dave = load_frequency_words(ROOT / "data/freq/HermitDave-ko-50k.txt")
+    kdrama = load_ranks(ROOT / "data/freq/KDrama.json")
     entries = []
     indexes = {}
     meaning_sets = []
@@ -65,7 +66,7 @@ def main():
             key = (hanja, hangul)
             if key not in indexes:
                 indexes[key] = len(entries)
-                entries.append([hanja, hangul, [], [], pokemon.get(hangul, 0), nikl.get(hangul, 0), hermit_dave.get(unicodedata.normalize("NFC", hangul), 0)])
+                entries.append([hanja, hangul, [], [], pokemon.get(hangul, 0), nikl.get(hangul, 0), hermit_dave.get(unicodedata.normalize("NFC", hangul), 0), kdrama.get(hangul, 0)])
                 meaning_sets.append(set())
                 definition_sets.append(set())
             index = indexes[key]

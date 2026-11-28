@@ -11,9 +11,10 @@ const entries = expandCatalog([
 	["𠀀", "테스트", [], [], 0, 0],
 ]);
 
-test("expands the third frequency rank", () => {
-	const [entry] = expandCatalog([["人", "인", [], [], 3, 2, 1]]);
+test("expands the third and fourth frequency ranks", () => {
+	const [entry] = expandCatalog([["人", "인", [], [], 3, 2, 1, 4]]);
 	assert.equal(entry.hermitDaveRank, 1);
+	assert.equal(entry.kdramaRank, 4);
 });
 
 test("selection search requires every character and sorts by mean rank", () => {

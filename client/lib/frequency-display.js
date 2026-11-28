@@ -47,6 +47,7 @@ function showFrequencyPopover(button, entry) {
 		frequencyLine("Pokémon", entry.pokemonRank),
 		frequencyLine("국립국어원", entry.niklRank),
 		frequencyLine("HermitDave 2018", entry.hermitDaveRank),
+		frequencyLine("KDrama", entry.kdramaRank),
 	);
 	popover.append(content);
 	document.body.append(popover);
